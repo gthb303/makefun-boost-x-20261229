@@ -58,3 +58,5 @@ if (remaining > 0) {
   console.log('all four slots filled for this edition');
 }
 console.log('pool likes stay in place until the results are out');
+
+console.log('tuesday edition: first post entered, three hourly slots to go');
